@@ -1,0 +1,19 @@
+spring:
+  kafka:
+    bootstrap-servers: kafka:9092
+    consumer:
+      group-id: agent-group
+      auto-offset-reset: earliest
+    producer:
+      acks: all
+  data:
+    redis:
+      host: redis
+      port: 6379
+
+topics:
+  input: input-topic
+  dlq: dlq-topic
+
+server:
+  port: 8080
